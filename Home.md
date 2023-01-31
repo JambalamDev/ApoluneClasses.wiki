@@ -1,4 +1,4 @@
-# Welcome to the Apolune Classes Documentation Page.
+# Welcome to the Apolune Classes Documentation Page
 This page contains all information on Apolune SMP's playable Classes.
 
 ## Classes:
@@ -13,5 +13,6 @@ The four current Classes are as follows:
 ### [VANGUARD](https://github.com/JambalamDev/ApoluneClasses/wiki/Vanguard)
 ### [THAUMATURGE](https://github.com/JambalamDev/ApoluneClasses/wiki/Thaumaturge)
 ### [ARTIFICER](https://github.com/JambalamDev/ApoluneClasses/wiki/Artificer)
+
 
 If you'd like to read my incessant brainstorming, check out the [Braimstorming](https://github.com/JambalamDev/ApoluneClasses/wiki/Brainstorming) page.
