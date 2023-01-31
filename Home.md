@@ -15,4 +15,7 @@ The four current Classes are as follows:
 ### [ARTIFICER](https://github.com/JambalamDev/ApoluneClasses/wiki/Artificer)
 
 
+
+
+
 If you'd like to read my incessant brainstorming, check out the [Braimstorming](https://github.com/JambalamDev/ApoluneClasses/wiki/Brainstorming) page.
