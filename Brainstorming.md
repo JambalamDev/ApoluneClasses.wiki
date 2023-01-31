@@ -14,9 +14,10 @@ This is my brainstorming page. This information isn't 100% decided, just what I'
 - shield bash ability, deals knock back and slows
 - Armour takes less damage
 
-### Berserker: spec into damage
-- connecting a melee attack increases attack speed for a short while, stacks infinitely
+### Breacher: spec into offence and crowd control
 - faster mining speed
+- does not exhaust from mining
+- connecting a melee attack increases attack speed for a short while, stacks infinitely
 
 ### 
 
