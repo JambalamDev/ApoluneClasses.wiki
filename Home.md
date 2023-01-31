@@ -14,8 +14,5 @@ The four current Classes are as follows:
 ### [THAUMATURGE](https://github.com/JambalamDev/ApoluneClasses/wiki/Thaumaturge)
 ### [ARTIFICER](https://github.com/JambalamDev/ApoluneClasses/wiki/Artificer)
 
-
-
-
-
+## Brainstorming:
 If you'd like to read my incessant brainstorming, check out the [Braimstorming](https://github.com/JambalamDev/ApoluneClasses/wiki/Brainstorming) page.
