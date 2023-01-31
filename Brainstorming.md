@@ -5,17 +5,18 @@
 - class ability: sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks
 - weapon proficiencies: two-handed
 
+- no knockback
+
 ### Sentinel: spec into defence
 - blocking with shield grants resistance
-- no knockback
 - shield bash ability, deals knock back and slows
 - Armour takes less damage
 
-### Agriculturalist: spec into farming
-- gains extra crops from harvesting and extra mob drops from farm animals
-- Tamed rideable animals get stat boosts
+### Berserker: spec into damage
+- connecting a melee attack increases attack speed for a short while, stacks infinitely
+- faster mining speed
 
-### Metalsmith: spec into mining and processing ores
+### 
 
 # Vanguard
 - speed: faster
