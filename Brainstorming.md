@@ -32,9 +32,11 @@ weapon incompetencies: none
 class ability: wall jump, wall cling, ledge mantle
 
 ### Rogue: spec into stealth
+- natural quick sneak
+- doesn’t make footsteps
 ### Ranger: spec into beast mastery
 - Tamed animals have permanent buffs and cannot die
-### Fighter: spec into weapon mastery 
+### Marksman: spec into ranged combat
 
 # Thaumaturge
 - speed: normal
