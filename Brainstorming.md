@@ -29,38 +29,39 @@ speed: faster
 health: normal
 Weapon proficiencies: light melee, light ranged
 weapon incompetencies: none
-class ability: wall jump, wall cling, ledge mantle
+Passive ability:
+- wall jump, wall cling, ledge mantle
+Class ability:
+- sneaking charges a high jump, sprinting charges a long jump
 
 ### Rogue: spec into stealth
 - natural quick sneak
 - doesn’t make footsteps
-### Ranger: spec into beast mastery
+- getting a kill makes player invis for 20 seconds
+- when in invis, player has increased speed, but dealing damage clears the effect
+
+### Beastmaster: spec into beast mastery
 - Tamed animals have permanent buffs and cannot die
+- Access to some spells, very minimal ether
+
 ### Marksman: spec into ranged combat
+- natural sniper enchantment, deals more damage the further away from the target
+- gains speed boost when hit be melee
 
 # Thaumaturge
-- speed: normal
-- health: lower
-- class ability: summon rift that grants constant saturation, damage resistance, and damage increase to any player inside
-- Weapon proficiencies: none
+speed: normal
+health: lower
+Weapon proficiencies: none
+Weapon incompetencies: heavy melee, heavy ranged
+class ability: cast spells using enchanted books, relies on an ether resource that recharges 1e/s
 
-- can craft Icarus wings
-
-### Arcanist: spec into enchants and potions
+### Occultist: spec into enchants
 - Better table enchants
 - Extra xp gain
 - Can craft runic tablet
+- unlocks more spells
+
+### Alchemist: spec into potions
 - potion extension
-- can craft dragon’s breath (water bottle + eye of ender)
-
-### Artificer: spec into technology and special crafting
-- can craft 
-- 
-
-### Biologist: spec into plant and animal experimentation
-- can craft a random spawn egg
-
-# Artificer
-- speed: normal
-- health: normal
-- 
+- can craft dragon’s breath
+- ability to drink a free potion that depends on the situation, potentially multiple at once if more than one condition is met
