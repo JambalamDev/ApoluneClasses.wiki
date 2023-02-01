@@ -12,17 +12,24 @@ class ability:
 
 - no knockback
 
-### Sentinel: spec into defence
-- blocking with shield grants resistance
+### Sentinel: spec into preventing damage
+Main idea: counter enemy attacks and retaliate harder
+- blocking with shield grants full-body immunity
 - shield bash ability, deals knock back and slows
-- Armour takes less damage
-- Final Stand grants resistance alongside other effects
+- Final Stand grants an overshield alongside other effects
 
-### Berserker: spec into offence and crowd control
+### Berserker: spec into offence
+Main idea: kill first think later
 - faster mining speed
 - does not exhaust from mining
 - connecting a melee attack increases attack speed for a short while, stacks infinitely
 - Final Stand grants strength alongside other effects
+
+### Titan: spec into crowd control and defence
+Main idea: cry about it
+- extreme defence but low offence
+- can become invulnerable, but becomes immobile and cannot take actions
+- heavy knockback dealing as well as pulls/displacement tools
 
 # Vanguard
 speed: faster
@@ -35,14 +42,18 @@ Class ability:
 - sneaking charges a high jump, sprinting charges a long jump
 
 ### Rogue: spec into stealth
+Main idea: run around invis, slice slice, back into invis
 - natural quick sneak
 - doesn’t make footsteps
+- ability to phase through openable blocks like doors and gates, makes a loud noise and makes player unable to sprint or invis for a while
 - getting a kill makes player invis for 20 seconds
 - when in invis, player has increased speed, but dealing damage clears the effect
 
 ### Beastmaster: spec into beast mastery
-- Tamed animals have permanent buffs and cannot die
-- Access to some spells, very minimal ether
+Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
+- Tamed animals take 50% less damage
+- Riding mobs grants the animal constant regen and increases your reach
+- MUCH less expensive collar tag enchants
 
 ### Marksman: spec into ranged combat
 - natural sniper enchantment, deals more damage the further away from the target
