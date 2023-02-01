@@ -1,11 +1,14 @@
 This is my brainstorming page. This information isn't 100% decided, just what I'm currently thinking. If you've got some suggestions or ideas, please contact me on discord, my tag is jam#8234.
 
 # Behemoth
-- speed: slower
-- health: high
-- passive ability: can’t die above half a heart, cooldown healing boost
-- class ability: sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks
-- weapon proficiencies: two-handed
+speed: slower
+health: high
+weapon proficiencies: all melee, heavy ranged
+weapon incompetencies: none
+passive ability:
+- can’t die above half a heart, cooldown healing boost
+class ability:
+- sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks
 
 - no knockback
 
@@ -13,19 +16,20 @@ This is my brainstorming page. This information isn't 100% decided, just what I'
 - blocking with shield grants resistance
 - shield bash ability, deals knock back and slows
 - Armour takes less damage
+- Final Stand grants resistance alongside other effects
 
-### Breacher: spec into offence and crowd control
+### Berserker: spec into offence and crowd control
 - faster mining speed
 - does not exhaust from mining
 - connecting a melee attack increases attack speed for a short while, stacks infinitely
-
-### 
+- Final Stand grants strength alongside other effects
 
 # Vanguard
-- speed: faster
-- health: normal
-- class ability: wall jump, wall cling, ledge mantle
-- Weapon proficiencies: one-handed
+speed: faster
+health: normal
+Weapon proficiencies: light melee, light ranged
+weapon incompetencies: none
+class ability: wall jump, wall cling, ledge mantle
 
 ### Rogue: spec into stealth
 ### Ranger: spec into beast mastery
