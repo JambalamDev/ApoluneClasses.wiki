@@ -66,6 +66,8 @@ Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 ### Marksman: spec into ranged combat
 - natural sniper enchantment, deals more damage the further away from the target
 - gains speed boost when hit be melee
+- all ranged attacks have a chance of applying posture break
+- arrow and bullet recipes craft twice as much
 - Hitting shots charges a rail gun shot, no drop or falloff and deals 10 piercing damage, use by zooming with a spyglass
 
 # Thaumaturge
@@ -85,3 +87,5 @@ class ability: cast spells using enchanted books, relies on an ether resource th
 - potion extension
 - can craft dragon’s breath
 - ability to drink a free potion that depends on the situation, potentially multiple at once if more than one condition is met
+
+### High Priest: spec into support
