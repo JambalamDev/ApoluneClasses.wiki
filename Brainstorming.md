@@ -77,15 +77,16 @@ Weapon proficiencies: none
 Weapon incompetencies: heavy melee, heavy ranged
 class ability: cast spells using enchanted books, relies on an ether resource that recharges 1e/s
 
-### Occultist: spec into enchants
+### Occultist: spec into enchants and combat spells
 - Better table enchants
 - Extra xp gain
 - Can craft runic tablet
-- unlocks more spells
+- unlocks more spells, including powerful curses
+- Gravity well: tosses projectile that slows and pulls entities to the center
 
 ### Alchemist: spec into potions
 - potion extension
 - can craft dragon’s breath
-- ability to drink a free potion that depends on the situation, potentially multiple at once if more than one condition is met
+- 
 
 ### High Priest: spec into support
