@@ -53,6 +53,7 @@ Main idea: run around invis, slice slice, back into invis
 - smoke grenade ability that slows entities, makes you invis, dealing damage reduces cooldown
 - getting a kill makes player invis for 20 seconds
 - when in invis, player has increased speed, but dealing damage clears the effect
+- Agility grants 
 
 ### Beastmaster: spec into beast mastery
 Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
