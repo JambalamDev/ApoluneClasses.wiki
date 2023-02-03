@@ -38,14 +38,16 @@ Main idea: cry about it
 - Final stand grants 99% damage resistance, but dramatically drops damage and speed
 ***
 # Vanguard
-speed: faster
-health: normal
-Weapon proficiencies: light melee, light ranged
-weapon incompetencies: none
-Passive ability:
-- wall jump, wall cling, ledge mantle
-Class ability:
-- sneaking charges a high jump, sprinting charges a long jump
+speed: faster  
+health: normal  
+Weapon proficiencies: light melee, light ranged  
+weapon incompetencies: none  
+
+Passive ability:  
+- wall jump, wall cling, ledge mantle  
+
+Class ability:  
+- sneaking charges a high jump, sprinting charges a long jump  
 
 ### Rogue: spec into stealth
 Main idea: run around invis, slice slice, back into invis
