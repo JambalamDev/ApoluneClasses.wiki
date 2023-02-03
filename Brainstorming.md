@@ -91,3 +91,6 @@ class ability:
 - potion extension
 - can craft dragon’s breath
 - ability to drink a free potion that depends on the situation, potentially multiple at once if more than one condition is met
+
+## Shaman: spec into healing
+
