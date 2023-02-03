@@ -5,6 +5,7 @@ speed: slower
 health: high  
 weapon proficiencies: all melee, heavy ranged  
 weapon incompetencies: none  
+
 passive ability:  
 - can’t die above half a heart, cooldown healing boost  
 
