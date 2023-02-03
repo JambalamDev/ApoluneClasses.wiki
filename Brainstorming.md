@@ -49,7 +49,7 @@ Passive ability:
 Class ability:  
 - sneaking charges a high jump, sprinting charges a long jump  
 
-### Rogue: spec into stealth
+## Rogue: spec into stealth
 Main idea: run around invis, slice slice, back into invis
 - natural quick sneak
 - doesn’t make footsteps
@@ -58,7 +58,7 @@ Main idea: run around invis, slice slice, back into invis
 - when in invis, player has increased speed, but dealing damage clears the effect
 - agility grants
 
-### Beastmaster: spec into beast mastery
+## Beastmaster: spec into beast mastery
 Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 - Tamed animals take 50% less damage
 - Riding mobs grants the animal constant regen and increases your reach
@@ -66,7 +66,7 @@ Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 - Battle Cry: applies speed and strength to you and any nearby tamed mobs. Passive tamed mobs get resistance instead of strength
 - Agility grants climbing on log blocks, leaf blocks, moss blocks
 
-### Marksman: spec into ranged combat
+## Marksman: spec into ranged combat
 - natural sniper enchantment, deals more damage the further away from the target
 - gains speed boost when hit be melee
 - all ranged attacks have a chance of applying posture break
@@ -74,19 +74,20 @@ Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 - Hitting shots charges a rail gun shot, no drop or falloff and deals 10 piercing damage
 ***
 # Thaumaturge
-speed: normal
-health: lower
-Weapon proficiencies: none
-Weapon incompetencies: heavy melee, heavy ranged
-class ability: cast spells using enchanted books, relies on an ether resource that recharges 1e/s
+speed: normal  
+health: lower  
+Weapon proficiencies: none  
+Weapon incompetencies: heavy melee, heavy ranged  
+class ability:  
+- cast spells using enchanted books, relies on an ether resource that recharges 1e/s  
 
-### Occultist: spec into enchants
+## Occultist: spec into enchants
 - Better table enchants
 - Extra xp gain
 - Can craft runic tablet
 - unlocks more spells
 
-### Alchemist: spec into potions
+## Alchemist: spec into potions
 - potion extension
 - can craft dragon’s breath
 - ability to drink a free potion that depends on the situation, potentially multiple at once if more than one condition is met
