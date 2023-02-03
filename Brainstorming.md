@@ -4,14 +4,14 @@ This is my brainstorming page. This information isn't 100% decided, just what I'
 speed: slower  
 health: high  
 weapon proficiencies: all melee, heavy ranged  
-weapon incompetencies: none
-passive ability:
-- can’t die above half a heart, cooldown healing boost
-class ability:
-- sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks
+weapon incompetencies: none  
+passive ability:  
+- can’t die above half a heart, cooldown healing boost  
+class ability:  
+- sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks  
 
-- no knockback
-- natural 10% damage resistance
+- no knockback  
+- natural 10% damage resistance  
 
 ### Sentinel: spec into preventing damage
 Main idea: counter enemy attacks and retaliate harder
