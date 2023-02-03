@@ -70,7 +70,7 @@ Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 - all ranged attacks have a chance of applying posture break
 - arrow and bullet recipes craft twice as much
 - Hitting shots charges a rail gun shot, no drop or falloff and deals 10 piercing damage
-
+***
 # Thaumaturge
 speed: normal
 health: lower
