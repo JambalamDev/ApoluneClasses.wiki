@@ -36,7 +36,7 @@ Main idea: cry about it
 - heavy knockback dealing as well as pulls/displacement tools
 - hook ability, pulls hit entity to player
 - Final stand grants 99% damage resistance, but dramatically drops damage and speed
-
+***
 # Vanguard
 speed: faster
 health: normal
