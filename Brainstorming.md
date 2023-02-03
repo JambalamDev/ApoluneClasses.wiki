@@ -12,7 +12,7 @@ passive ability:
 class ability:  
 - sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks  
 
-Class details:
+Class specific passives:
 - no knockback  
 - natural 10% damage resistance  
 
