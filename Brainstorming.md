@@ -16,13 +16,13 @@ Class specific passives:
 - no knockback  
 - natural 10% damage resistance  
 
-### Sentinel: spec into preventing damage
+## Sentinel: spec into preventing damage
 Main idea: counter enemy attacks and retaliate harder
 - blocking with shield grants full-body immunity
 - shield bash ability, deals knock back and slows
 - Final Stand grants an overshield alongside other effects
 
-### Berserker: spec into offence
+## Berserker: spec into offence
 Main idea: kill first think later
 - faster mining speed
 - does not exhaust from mining
@@ -30,7 +30,7 @@ Main idea: kill first think later
 - connecting a melee attack increases attack speed for a short while, stacks infinitely
 - Final Stand grants strength alongside other effects
 
-### Titan: spec into crowd control and defence
+## Titan: spec into crowd control and defence
 Main idea: cry about it
 - extreme defence but low offence
 - heavy knockback dealing as well as pulls/displacement tools
