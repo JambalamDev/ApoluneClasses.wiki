@@ -1,9 +1,9 @@
 This is my brainstorming page. This information isn't 100% decided, just what I'm currently thinking. If you've got some suggestions or ideas, please contact me on discord, my tag is jam#8234.
 
 # Behemoth
-speed: slower
-health: high
-weapon proficiencies: all melee, heavy ranged
+speed: slower  
+health: high  
+weapon proficiencies: all melee, heavy ranged  
 weapon incompetencies: none
 passive ability:
 - can’t die above half a heart, cooldown healing boost
