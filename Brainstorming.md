@@ -11,6 +11,7 @@ class ability:
 - sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks
 
 - no knockback
+- natural 10% damage resistance
 
 ### Sentinel: spec into preventing damage
 Main idea: counter enemy attacks and retaliate harder
@@ -22,14 +23,16 @@ Main idea: counter enemy attacks and retaliate harder
 Main idea: kill first think later
 - faster mining speed
 - does not exhaust from mining
+- ballistic slam ability, activated from being in the air, slams down and AOE damage, bigger radius and more damage from higher up, fall immunity during use
 - connecting a melee attack increases attack speed for a short while, stacks infinitely
 - Final Stand grants strength alongside other effects
 
 ### Titan: spec into crowd control and defence
 Main idea: cry about it
 - extreme defence but low offence
-- can become invulnerable, but becomes immobile and cannot take actions
 - heavy knockback dealing as well as pulls/displacement tools
+- hook ability, pulls hit entity to player
+- Final stand grants 99% damage resistance, but dramatically drops damage and speed
 
 # Vanguard
 speed: faster
@@ -45,20 +48,25 @@ Class ability:
 Main idea: run around invis, slice slice, back into invis
 - natural quick sneak
 - doesn’t make footsteps
-- ability to phase through openable blocks like doors and gates, makes a loud noise and makes player unable to sprint or invis for a while
+- smoke grenade ability that slows entities, makes you invis, dealing damage reduces cooldown
 - getting a kill makes player invis for 20 seconds
 - when in invis, player has increased speed, but dealing damage clears the effect
+- agility grants
 
 ### Beastmaster: spec into beast mastery
 Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 - Tamed animals take 50% less damage
 - Riding mobs grants the animal constant regen and increases your reach
 - MUCH less expensive collar tag enchants
+- Battle Cry: applies speed and strength to you and any nearby tamed mobs. Passive tamed mobs get resistance instead of strength
+- Agility grants climbing on log blocks, leaf blocks, moss blocks
 
 ### Marksman: spec into ranged combat
 - natural sniper enchantment, deals more damage the further away from the target
 - gains speed boost when hit be melee
-- 
+- all ranged attacks have a chance of applying posture break
+- arrow and bullet recipes craft twice as much
+- Hitting shots charges a rail gun shot, no drop or falloff and deals 10 piercing damage
 
 # Thaumaturge
 speed: normal
