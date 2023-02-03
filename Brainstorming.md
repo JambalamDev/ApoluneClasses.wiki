@@ -7,6 +7,7 @@ weapon proficiencies: all melee, heavy ranged
 weapon incompetencies: none  
 passive ability:  
 - can’t die above half a heart, cooldown healing boost  
+  
 
 class ability:  
 - sprinting speeds up, hitting things hurts + launches them, full speed breaks blocks  
