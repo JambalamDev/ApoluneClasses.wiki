@@ -55,9 +55,8 @@ Main idea: run around invis, slice slice, back into invis
 - natural quick sneak
 - doesn’t make footsteps
 - smoke grenade ability that slows entities, makes you invis, dealing damage reduces cooldown
-- getting a kill makes player invis for 20 seconds
-- when in invis, player has increased speed, but dealing damage clears the effect
-- agility grants
+- getting a kill makes player invis for 20 seconds, dealing damage while invis clears the effect
+- agility grants increased speed while invis
 
 ## Beastmaster: spec into beast mastery
 Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
@@ -95,4 +94,4 @@ class ability:
 - ability to drink a free potion that depends on the situation, potentially multiple at once if more than one condition is met
 
 ## Shaman: spec into healing
-
+- 
