@@ -36,6 +36,7 @@ Main idea: cry about it
 - heavy knockback dealing as well as pulls/displacement tools
 - hook ability, pulls hit entity to player
 - Final stand grants 99% damage resistance, but dramatically drops damage and speed
+
 ***
 # Vanguard
 speed: faster  
@@ -72,6 +73,7 @@ Main idea: WHO LET THE DOGS OUT WOOF WOOF WOOF
 - all ranged attacks have a chance of applying posture break
 - arrow and bullet recipes craft twice as much
 - Hitting shots charges a rail gun shot, no drop or falloff and deals 10 piercing damage
+
 ***
 # Thaumaturge
 speed: normal  
