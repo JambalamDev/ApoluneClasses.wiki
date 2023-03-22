@@ -8,11 +8,10 @@ The Class system grants players a set of abilities and interactions with the gam
 Subclasses are a way for players to tweak their class and make combinations that enhance their preferred styles of gameplay. These subclasses are more specific than main classes, with the intent of allowing players to go deeper into the intricate details of their play style, and individualize their experience for themselves.
 
 ## Links:
-The four current Classes are as follows:
+The three current Classes are as follows:
 ### [BEHEMOTH](https://github.com/JambalamDev/ApoluneClasses/wiki/Behemoth)
 ### [VANGUARD](https://github.com/JambalamDev/ApoluneClasses/wiki/Vanguard)
 ### [THAUMATURGE](https://github.com/JambalamDev/ApoluneClasses/wiki/Thaumaturge)
-### [ARTIFICER](https://github.com/JambalamDev/ApoluneClasses/wiki/Artificer)
 
 ## Brainstorming:
 If you'd like to read my incessant brainstorming, check out the [Braimstorming](https://github.com/JambalamDev/ApoluneClasses/wiki/Brainstorming) page.
